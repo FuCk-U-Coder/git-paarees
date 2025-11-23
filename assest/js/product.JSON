@@ -1,0 +1,298 @@
+[
+  {
+    "id": 1,
+    "name": "Creed Royal Mayfair",
+    "price": 330,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/1.png",
+      "images/cards/1-1.png",
+      "images/cards/1-2.png",
+      "images/cards/1-3.png"
+    ],
+    "description": "Premium perfume for elegant occasions."
+  },
+  {
+    "id": 2,
+    "name": "Absolu Aventus",
+    "price": 330,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/2.png",
+      "images/cards/2-1.png",
+      "images/cards/2-2.png",
+      "images/cards/2-3.png"
+    ],
+    "description": "Classic fragrance for confident men."
+  },
+  {
+    "id": 3,
+    "name": "Oud Royal",
+    "price": 350,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/3.png",
+      "images/cards/3-1.png",
+      "images/cards/3-2.png",
+      "images/cards/3-3.png"
+    ],
+    "description": "Luxurious unisex perfume with oriental notes."
+  },
+  {
+    "id": 4,
+    "name": "Wind Flower",
+    "price": 330,
+    "brand": "Creed",
+    "category": "For Her",
+    "images": [
+      "images/cards/4.png",
+      "images/cards/4-1.png",
+      "images/cards/4-2.png",
+      "images/cards/4-3.png"
+    ],
+    "description": "Fresh floral scent for everyday elegance."
+  },
+  {
+    "id": 5,
+    "name": "Centaurus",
+    "price": 360,
+    "brand": "Creed",
+    "category": "Unisex",
+    "images": [
+      "images/cards/5.png",
+      "images/cards/5-2.png",
+      "images/cards/5-3.png",
+      "images/cards/5-1.png"
+    ],
+    "description": "Woody aromatic fragrance for modern men."
+  },
+  {
+    "id": 6,
+    "name": "Royal Mayfair",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Her",
+    "images": [
+      "images/cards/6.png",
+      "images/cards/6-1.png",
+      "images/cards/6-2.png",
+      "images/cards/6-3.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  }
+  ,
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  }
+  ,
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  },
+  {
+    "id": 7,
+    "name": "Oud Royal",
+    "price": 340,
+    "brand": "Creed",
+    "category": "For Him",
+    "images": [
+      "images/cards/7.png",
+      "images/cards/7-1.png",
+      "images/cards/7.png",
+      "images/cards/7.png"
+    ],
+    "description": "Sweet and floral scent for joyful moments."
+  }
+]

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="Description" content="Enter your description here" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="assest/css/style.css" />
+    <title>PAAREES | PERFUME</title>
+  </head>
+  <body>
+    <div class="head" id="head">
+      <div class="subhead">
+        <div class="logo"><img src="images/Untitled design.png" alt="" /></div>
+        <h1>PAAREES</h1>
+        <div class="icons">
+          <div class="noX" id="noX"><i class="fa-solid fa-circle-xmark" onclick="sbh()"></i></div>
+            <i class="fa-solid fa-x" id="close1" onclick="navo(),show()"></i>
+            <i class="fa-solid fa-bars" id="nav-ico" onclick="navi(), hide()"></i>
+            <i class="fa-solid fa-magnifying-glass" onclick="sbuh()" id="GlassIco"></i>
+            <i class="fa-regular fa-circle-user" id="user" onclick="href='indexe.html'"></i>
+        </div>
+      </div>
+
+      <div class="searchbar" id="searchbar">
+        <input type="text" class="ser-br" id="ser-br" />
+        <span class="ser-ar" id="ser-ar"
+          ><i class="fa-solid fa-circle-arrow-right"></i
+        ></span>
+      </div>
+
+      <div class="nav">
+        <nav>
+          <ul>
+            <span id="close1" onclick="navo()" ><i class="fa-solid fa-x"></i></span>
+            <li class="navli"><a href="#features">FEATURE</a></li>
+            <li class="navli"><a href="index.html#hero">HOME</a></li>
+            <li class="navli"><a href="index.html#shop">SHOP</a></li>
+            <li class="navli"><a href="about.html">ABOUT</a></li>
+            <li class="navli"><a href="contact.html">CONTACT</a></li>
+            <li class="navli" id="LOGIN"><a href="">LOGIN</a></li>
+            <li class="navli">
+              <a href="#Categories">CATEGORIES</a>
+              <ul class="drop-d">
+                <li class="cate"><a href="">For Her</a></li>
+                <li class="cate"><a href="">For Him</a></li>
+                <li class="cate"><a href="">unisex</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+      <div class="searchbar" id="searchbar">
+        <input type="text" class="ser-br" id="ser-br" />
+        <span class="ser-ar" id="ser-ar"
+          ><i class="fa-solid fa-circle-arrow-right"></i
+        ></span>
+      </div>
+
+      <div class="nav">
+        <nav>
+          <ul>
+            <span id="close1" onclick="navo()" ><i class="fa-solid fa-x"></i></span>
+            <li class="navli"><a href="#features">FEATURE</a></li>
+            <li class="navli"><a href="index.html#hero">HOME</a></li>
+            <li class="navli"><a href="index.html#shop">SHOP</a></li>
+            <li class="navli"><a href="about.html">ABOUT</a></li>
+            <li class="navli"><a href="">CONTACT</a></li>
+            <li class="navli" id="LOGIN"><a href="">LOGIN</a></li>
+            <li class="navli">
+              <a href="#Categories">CATEGORIES</a>
+              <ul class="drop-d">
+                <li class="cate"><a href="">For Her</a></li>
+                <li class="cate"><a href="">For Him</a></li>
+                <li class="cate"><a href="">unisex</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <style>
+      .about{
+        width: 100%;
+        height: auto;
+      }
+      .headAbout{
+        text-align: center;
+        padding-top: 10px;
+      }
+      .sec1{
+        width: 100%;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .imageAbout{
+        position: relative;
+        width: 100%;
+      }
+      .imageAbout img{
+        width: 100%;
+      }
+      .TextAbout{
+        position: absolute;
+        top: 60%;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 45px;
+        text-align: center;
+        color: aliceblue;
+        font-weight: 700;
+        margin-top: 0;
+        padding-top: 0;
+      }
+           .fst-p{
+        margin-bottom: 0;
+      }
+      .sub-p{
+        font-weight: 400;
+        font-size: 22px;
+        padding-top: 0;
+        margin-top: 0;
+
+      }
+      .second{
+        min-height: 100vh;
+      }
+      @media (max-width: 435px) {
+        .TextAbout{
+        position: absolute;
+        top: 45%;
+        left: 0;
+        width: auto;
+        text-align: left;
+        padding-left: 0;
+        left: 0;
+        font-size: 25px;
+        text-align: center;
+        color: aliceblue;
+        font-weight: 700;
+        margin-top: 0;
+        padding-top: 0;
+        padding-bottom: 0;
+        margin-bottom: 0;
+      }
+      .sub-p{
+        font-weight: 400;
+        font-size: 12px;
+        padding-top: 0;
+        margin-top: 0;
+
+      }
+      .fst-p{
+        margin-bottom: 0;
+      }
+      }
+    </style>
+
+<section class="about">
+<h1 class="headAbout">ABOUT PAAREES</h1>
+<div class="sec1">
+        <div class="imageAbout">
+    <img src="images/about/who.png" alt="">
+        <div class="TextAbout"><p class="fst-p" >Who We Are</p>
+        <p class="sub-p">
+          We are a luxury fragrance brand committed to crafting elegant, long-lasting scents that define your unique style.
+        </p>
+      </div>
+  </div>
+</div>
+</section>
+<section class="second">
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+</body>
+<script src="assest/js/index.js"></script>
+</html>
